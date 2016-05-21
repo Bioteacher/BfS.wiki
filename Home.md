@@ -6,6 +6,8 @@ Liebe Schülerinnen und Schüler
 
 Hier finden Sie ein paar Links, die Ihnen helfen, die Lernziele zu erreichen.
 
+Ressourcen zum [Verdauug](www.wikipedia.org) 
+
 www.KhanAcademy.org bietet Videos und Erklärungen zu vielen Themen der Natur- und Geisteswissenschaften.
 
 www.spektrum.de/lexikon/ hilft Ihnen in den Naturwissenschaft.
