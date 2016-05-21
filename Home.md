@@ -6,7 +6,8 @@ Liebe Schülerinnen und Schüler
 
 Hier finden Sie ein paar Links, die Ihnen helfen, die Lernziele zu erreichen.
 
-Ressourcen zum [Verdauung] (Verdauung) 
+Ressourcen zur [Verdauung] (Verdauung)
+Ressourcen zum [Immunsystem] (Immunsystem)  
 
 www.KhanAcademy.org bietet Videos und Erklärungen zu vielen Themen der Natur- und Geisteswissenschaften.
 
