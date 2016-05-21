@@ -6,7 +6,7 @@ Liebe Schülerinnen und Schüler
 
 Hier finden Sie ein paar Links, die Ihnen helfen, die Lernziele zu erreichen.
 
-Ressourcen zum [Verdauug](www.wikipedia.org) 
+Ressourcen zum [Verdauung] (Verdauung) 
 
 www.KhanAcademy.org bietet Videos und Erklärungen zu vielen Themen der Natur- und Geisteswissenschaften.
 
