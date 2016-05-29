@@ -1,1 +1,1 @@
-lorem ipsum
+http://naehrwertdaten.ch
